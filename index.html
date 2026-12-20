@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Govt Shah Sultan College’s Strangers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Anonymous one-to-one chat for students of Govt Shah Sultan College, Bogura.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="cl"><circle cx="22" cy="24" r="20"/></clipPath>
+<symbol id="logo" viewBox="0 0 64 48"><circle cx="22" cy="24" r="20" fill="var(--em)"/><circle cx="42" cy="24" r="20" fill="var(--coral)"/><circle cx="42" cy="24" r="20" fill="var(--bg)" clip-path="url(#cl)"/></symbol></defs></svg>
+
+<main id="home" class="view">
+  <svg class="mark" viewBox="0 0 64 48" role="img" aria-label="Two circles meeting"><use href="#logo"/></svg>
+  <h1>Govt Shah Sultan College’s Strangers</h1>
+  <p class="sub">সরকারি শাহ সুলতান কলেজ, বগুড়া। আজ কার সাথে কথা হবে?</p>
+  <p class="note" id="online" aria-live="polite"></p>
+  <ul class="rules">
+    <li>তোমার পরিচয় গোপন থাকে, চ্যাট কোথাও সেভ হয় না।</li>
+    <li>সম্মান করে কথা বলো। অস্বস্তি হলে Report চাপো।</li>
+    <li>নাম, নম্বর বা ঠিকানা দিও না।</li>
+  </ul>
+  <label class="field" id="codeRow" hidden>কলেজ কোড (College code)<input id="code" autocomplete="off" placeholder="কোডটি লেখো"></label>
+  <label class="chk"><input type="checkbox" id="ok"><span>আমি এই কলেজের শিক্ষার্থী এবং নিয়ম মানব। I’m a student here and I’ll follow the rules.</span></label>
+  <p class="warn" id="warn" role="alert" hidden></p>
+  <button class="pri" id="go" disabled>চ্যাট শুরু করো (Start chatting)</button>
+</main>
+
+<main id="wait" class="view center" hidden>
+  <div class="pulse"><i></i><i></i></div>
+  <h2>একজন অচেনা কাউকে খুঁজছি…</h2>
+  <p class="sub">Looking for someone. Keep this page open.</p>
+  <button id="cancel">বাদ দাও (Cancel)</button>
+</main>
+
+<main id="chat" class="view" hidden>
+  <header class="top">
+    <svg class="mini" viewBox="0 0 64 48" aria-hidden="true"><use href="#logo"/></svg>
+    <div class="t"><strong>Stranger</strong><small id="typ">অনলাইন</small></div>
+    <button id="report">Report</button>
+    <button id="next">Next</button>
+    <button id="exit" aria-label="Leave chat">✕</button>
+  </header>
+  <div id="msgs" aria-live="polite"></div>
+  <button id="kin" hidden>আর অচেনা নই (Not strangers anymore)</button>
+  <form id="f" autocomplete="off"><input id="txt" maxlength="500" placeholder="কিছু লেখো…" aria-label="Message"><button id="send">Send</button></form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
